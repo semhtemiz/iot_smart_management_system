@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+influxdb-client
+pydantic
+python-dotenv
+google-generativeai
